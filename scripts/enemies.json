@@ -1,0 +1,732 @@
+[
+ {
+  "id": "hollow",
+  "look": {
+   "kind": "biped",
+   "color": 7174746,
+   "accent": 4864554,
+   "glow": 16763972,
+   "scale": 1,
+   "extras": [
+    "hollow",
+    "pitchfork",
+    "flannel"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "jackalope",
+  "look": {
+   "kind": "beast",
+   "color": 11569754,
+   "accent": 15261896,
+   "glow": 16724016,
+   "scale": 0.9,
+   "extras": [
+    "antlers",
+    "ears"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "crawler",
+  "look": {
+   "kind": "crawler",
+   "color": 2039590,
+   "accent": 3814208,
+   "glow": 16742912,
+   "scale": 0.8,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "deputy",
+  "look": {
+   "kind": "biped",
+   "color": 3885675,
+   "accent": 13215562,
+   "glow": 16720418,
+   "scale": 1,
+   "extras": [
+    "hat",
+    "revolverprop",
+    "coat"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "bull",
+  "look": {
+   "kind": "beast",
+   "color": 5913130,
+   "accent": 15261896,
+   "glow": 16720384,
+   "scale": 2,
+   "extras": [
+    "horns",
+    "spikes"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "sentry",
+  "look": {
+   "kind": "floater",
+   "color": 13159636,
+   "accent": 3357252,
+   "glow": 16724821,
+   "scale": 0.8,
+   "extras": [
+    "fins"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "guard",
+  "look": {
+   "kind": "biped",
+   "color": 14277088,
+   "accent": 12597547,
+   "glow": 16729190,
+   "scale": 1.05,
+   "extras": [
+    "helmet",
+    "shoulders",
+    "rifle",
+    "armor"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "daemon",
+  "look": {
+   "kind": "floater",
+   "color": 3407820,
+   "accent": 736058,
+   "glow": 6750190,
+   "scale": 1,
+   "extras": [
+    "rings"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "mech",
+  "look": {
+   "kind": "biped",
+   "color": 4937059,
+   "accent": 16096779,
+   "glow": 16738816,
+   "scale": 1.9,
+   "extras": [
+    "cannon",
+    "shoulders"
+   ],
+   "bulk": 1.6
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "stormwraith",
+  "look": {
+   "kind": "floater",
+   "color": 5925808,
+   "accent": 14739711,
+   "glow": 12309759,
+   "scale": 1.2,
+   "extras": [
+    "tentacles"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "gasbag",
+  "look": {
+   "kind": "floater",
+   "color": 14262374,
+   "accent": 10506797,
+   "glow": 16764006,
+   "scale": 1.4,
+   "extras": [
+    "spots"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "shard",
+  "look": {
+   "kind": "golem",
+   "color": 9413816,
+   "accent": 14742783,
+   "glow": 6741503,
+   "scale": 1,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "titan",
+  "look": {
+   "kind": "golem",
+   "color": 8162978,
+   "accent": 14217471,
+   "glow": 4508927,
+   "scale": 2.2,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "frost",
+  "look": {
+   "kind": "biped",
+   "color": 10475752,
+   "accent": 16777215,
+   "glow": 6742271,
+   "scale": 1.1,
+   "extras": [
+    "ice",
+    "shardstaff"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "tilter",
+  "look": {
+   "kind": "beast",
+   "color": 3829413,
+   "accent": 11596031,
+   "glow": 65535,
+   "scale": 1.2,
+   "extras": [
+    "spikes"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "lurker",
+  "look": {
+   "kind": "crawler",
+   "color": 666186,
+   "accent": 65493,
+   "glow": 65493,
+   "scale": 2.4,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "siren",
+  "look": {
+   "kind": "floater",
+   "color": 1789834,
+   "accent": 10545407,
+   "glow": 10092543,
+   "scale": 1.3,
+   "extras": [
+    "tentacles"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "knight",
+  "look": {
+   "kind": "biped",
+   "color": 2829634,
+   "accent": 9279918,
+   "glow": 16727536,
+   "scale": 1.9,
+   "extras": [
+    "helmet",
+    "shoulders",
+    "cape",
+    "spear"
+   ],
+   "bulk": 1.5
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "voidhound",
+  "look": {
+   "kind": "beast",
+   "color": 1183519,
+   "accent": 8338943,
+   "glow": 12541951,
+   "scale": 1.3,
+   "extras": [
+    "spikes",
+    "horns"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "deckhand",
+  "look": {
+   "kind": "biped",
+   "color": 8018480,
+   "accent": 15777888,
+   "glow": 16771488,
+   "scale": 1,
+   "extras": [
+    "hollow",
+    "helmet",
+    "wrench",
+    "hazsuit"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "cinder",
+  "look": {
+   "kind": "crawler",
+   "color": 3809300,
+   "accent": 16742944,
+   "glow": 16756800,
+   "scale": 0.8,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "galegunner",
+  "look": {
+   "kind": "biped",
+   "color": 5914664,
+   "accent": 15253616,
+   "glow": 16707722,
+   "scale": 1.05,
+   "extras": [
+    "helmet",
+    "shoulders",
+    "longrifle",
+    "cloak"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "thunderhulk",
+  "look": {
+   "kind": "biped",
+   "color": 4864608,
+   "accent": 12636415,
+   "glow": 12309759,
+   "scale": 1.8,
+   "extras": [
+    "shoulders",
+    "spikes"
+   ],
+   "bulk": 1.7
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "ringhopper",
+  "look": {
+   "kind": "beast",
+   "color": 11057352,
+   "accent": 14742783,
+   "glow": 6741503,
+   "scale": 0.9,
+   "extras": [
+    "ears",
+    "spikes"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "bandit",
+  "look": {
+   "kind": "biped",
+   "color": 6969914,
+   "accent": 13148240,
+   "glow": 16765056,
+   "scale": 1,
+   "extras": [
+    "hat",
+    "carbine",
+    "scarf",
+    "robe"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "crystalhusk",
+  "look": {
+   "kind": "biped",
+   "color": 9413816,
+   "accent": 14742783,
+   "glow": 6741503,
+   "scale": 1.05,
+   "extras": [
+    "hollow",
+    "ice",
+    "crystalarm"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "sleeper",
+  "look": {
+   "kind": "biped",
+   "color": 10475752,
+   "accent": 3828346,
+   "glow": 6742271,
+   "scale": 1,
+   "extras": [
+    "hollow",
+    "helmet",
+    "iceaxe",
+    "cryotank"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "icemite",
+  "look": {
+   "kind": "crawler",
+   "color": 12577008,
+   "accent": 16777215,
+   "glow": 10088191,
+   "scale": 0.8,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "glacierbrute",
+  "look": {
+   "kind": "golem",
+   "color": 8370376,
+   "accent": 15269887,
+   "glow": 6742271,
+   "scale": 2,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "drowned",
+  "look": {
+   "kind": "biped",
+   "color": 1789834,
+   "accent": 6750190,
+   "glow": 10092543,
+   "scale": 1,
+   "extras": [
+    "hollow",
+    "harpoon",
+    "diver"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "brinecrab",
+  "look": {
+   "kind": "crawler",
+   "color": 2377338,
+   "accent": 8444159,
+   "glow": 10092543,
+   "scale": 1.4,
+   "extras": [],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "choirvoid",
+  "look": {
+   "kind": "floater",
+   "color": 729682,
+   "accent": 6750190,
+   "glow": 10092543,
+   "scale": 1.2,
+   "extras": [
+    "rings"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "hollowprime",
+  "look": {
+   "kind": "biped",
+   "color": 2760256,
+   "accent": 8141549,
+   "glow": 16727536,
+   "scale": 1.05,
+   "extras": [
+    "hollow",
+    "spikes",
+    "scythe"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "eyeofhades",
+  "look": {
+   "kind": "floater",
+   "color": 723732,
+   "accent": 16727536,
+   "glow": 16727536,
+   "scale": 1.2,
+   "extras": [
+    "rings"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": true
+ },
+ {
+  "id": "kuiperwolf",
+  "look": {
+   "kind": "beast",
+   "color": 1709096,
+   "accent": 8141549,
+   "glow": 12541951,
+   "scale": 0.95,
+   "extras": [
+    "ears"
+   ],
+   "bulk": 1
+  },
+  "boss": false,
+  "ranged": false
+ },
+ {
+  "id": "earth",
+  "look": {
+   "kind": "biped",
+   "color": 1780297,
+   "accent": 12131356,
+   "glow": 16720418,
+   "scale": 2.5,
+   "extras": [
+    "tie",
+    "hair",
+    "aura"
+   ],
+   "bulk": 1.3
+  },
+  "boss": true,
+  "ranged": true
+ },
+ {
+  "id": "mars",
+  "look": {
+   "kind": "biped",
+   "color": 13751771,
+   "accent": 1120295,
+   "glow": 3718648,
+   "scale": 2.8,
+   "extras": [
+    "helmet",
+    "jets",
+    "cannon",
+    "shoulders",
+    "aura"
+   ],
+   "bulk": 1.7
+  },
+  "boss": true,
+  "ranged": true
+ },
+ {
+  "id": "jupiter",
+  "look": {
+   "kind": "floater",
+   "color": 11817737,
+   "accent": 16639626,
+   "glow": 16707722,
+   "scale": 4,
+   "extras": [
+    "tentacles",
+    "rings",
+    "aura",
+    "spots"
+   ],
+   "bulk": 1
+  },
+  "boss": true,
+  "ranged": true
+ },
+ {
+  "id": "saturn",
+  "look": {
+   "kind": "golem",
+   "color": 10135997,
+   "accent": 14742783,
+   "glow": 6741503,
+   "scale": 3.6,
+   "extras": [
+    "ring",
+    "aura"
+   ],
+   "bulk": 1
+  },
+  "boss": true,
+  "ranged": true
+ },
+ {
+  "id": "uranus",
+  "look": {
+   "kind": "biped",
+   "color": 10475752,
+   "accent": 16777215,
+   "glow": 6742271,
+   "scale": 3,
+   "extras": [
+    "ice",
+    "crown",
+    "cape",
+    "aura"
+   ],
+   "bulk": 1.5
+  },
+  "boss": true,
+  "ranged": true
+ },
+ {
+  "id": "neptune",
+  "look": {
+   "kind": "floater",
+   "color": 1789834,
+   "accent": 6750190,
+   "glow": 10092543,
+   "scale": 4.2,
+   "extras": [
+    "tentacles",
+    "aura",
+    "rings"
+   ],
+   "bulk": 1
+  },
+  "boss": true,
+  "ranged": true
+ },
+ {
+  "id": "pluto",
+  "look": {
+   "kind": "biped",
+   "color": 723732,
+   "accent": 8141549,
+   "glow": 16727536,
+   "scale": 3.4,
+   "extras": [
+    "crown",
+    "cape",
+    "shoulders",
+    "aura",
+    "cannon"
+   ],
+   "bulk": 1.7
+  },
+  "boss": true,
+  "ranged": true
+ },
+ {
+  "id": "moon",
+  "look": {
+   "kind": "biped",
+   "color": 12106952,
+   "accent": 2105900,
+   "glow": 16777215,
+   "scale": 3,
+   "extras": [
+    "helmet",
+    "shoulders",
+    "jets",
+    "aura",
+    "cannon"
+   ],
+   "bulk": 1.8
+  },
+  "boss": true,
+  "ranged": true
+ }
+]
